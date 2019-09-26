@@ -1,4 +1,4 @@
-## dtp2.0 使用手册
+## dtp2.0 使用手册； 注意2.0.0版本废弃（该版本事务提交有问题），使用2.0.1
 ### 1、阅读配置文件application.yml
 #### 配置场景举例：
 ##### 客户端表A包括字段c1,c2； 接收端表B包含字段c1和c3，当A表新增数据时，传给表B，字段对应关系B.c1=A.c1 B.c3=A.c2
@@ -141,7 +141,7 @@ dtp:
 ### 2、数据源配置文件application-datasource.yml
 ### 启动命令
 ```
-    java -jar dtp-2.0.0-SNAPSHOT.jar
+    java -jar dtp-2.0.1-SNAPSHOT.jar
 ```
 
 ### 3、任务表结构
